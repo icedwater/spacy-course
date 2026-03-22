@@ -1,0 +1,9 @@
+# vim swaps
+.*.sw?
+
+# python binaries
+__pycache__/
+*.py?
+
+# uv lock file
+uv.lock
